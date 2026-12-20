@@ -102,3 +102,7 @@ The suite covers multi-sheet ingestion, header sanitisation, read-only enforceme
 - `.xlsb` is not supported; `.xlsx`, `.xlsm`, `.xls` and `.csv` are.
 - Excel formulas are read as cached values via openpyxl; recalculation is not performed.
 - No charts yet — results are tables plus the written answer.
+
+## License
+
+MIT License — Copyright (c) 2026 Ameen Araf Ali Khan. See [LICENSE](LICENSE).
